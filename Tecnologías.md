@@ -1,8 +1,6 @@
-> >El lenguaje de programación que estoy usando es Java(17) ya que me ayudará a la hora de
-manejar objetos y también por que se trata de un lenguaje independiente de la plataforma,
-es decir, cualquier programa creado a través de Java podrá funcionar correctamente en
-ordenadores de todo tipo y con sistemas operativos distintos.
-Maven es una herramienta de software para la gestión de dependencias que sean
+1. El lenguaje de programación que estoy usando es Java(17) ya que me ayudará a la hora de manejar objetos y también por que se trata de un lenguaje independiente de la plataforma, es decir, cualquier programa creado a través de Java podrá funcionar correctamente en ordenadores de todo tipo y con sistemas operativos distintos.
+
+2. Maven es una herramienta de software para la gestión de dependencias que sean
 necesarias para el proyecto y construcción de proyectos Java, Se podría describir como un
 sistema de estándares, un repositorio, y un software usado para manejar y describir
 proyectos.
